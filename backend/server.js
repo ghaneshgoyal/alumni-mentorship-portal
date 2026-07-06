@@ -53,6 +53,10 @@ async function seedDatabase() {
 }
 seedDatabase();
 
+app.get('/', (req, res) => {
+  res.send('NSUT Alumni Portal Backend is Live!');
+});
+
 app.get('/api/posts', async (req, res) => {
   try {
     const posts = await postsDB.find({});
