@@ -24,12 +24,12 @@ export default function App() {
   const [postTag, setPostTag] = useState('#General');
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/posts')
+    fetch('https://alumni-mentorship-portal-2.onrender.com/api/posts')
       .then(res => res.json())
       .then(data => setPosts(data))
       .catch(err => console.error("Error fetching posts:", err));
 
-    fetch('http://localhost:5000/api/bookings')
+    fetch('https://alumni-mentorship-portal-2.onrender.com/api/bookings')
       .then(res => res.json())
       .then(data => setBookings(data))
       .catch(err => console.error("Error fetching bookings:", err));
