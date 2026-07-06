@@ -58,7 +58,7 @@ export default function App() {
       status: "Pending"
     };
 
-    fetch('http://localhost:5000/api/bookings', {
+    fetch('https://alumni-mentorship-portal-2.onrender.com/api/bookings', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(newBooking)
@@ -87,7 +87,7 @@ export default function App() {
       comments: []
     };
 
-    fetch('http://localhost:5000/api/posts', {
+    fetch('https://alumni-mentorship-portal-2.onrender.com/api/posts', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(newPost)
